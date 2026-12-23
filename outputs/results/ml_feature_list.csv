@@ -1,0 +1,11 @@
+Feature_Order,Feature_Name,Feature_Group,Non_Null_Count,Corr_With_Fatal_Pct_2016,Rationale,Role,Missing_Values_In_Model_Data
+1,total_accidents_2016,Scale / Exposure,36,-0.2887,Complete 36-State/UT measure of overall 2016 accident volume.,Input Predictor,0
+2,pct_change_2014_2016,Temporal Trend,36,-0.183,Captures 2014-to-2016 relative crash change across all 36 States/UTs without Telangana NA.,Input Predictor,0
+3,share_2016_motor_cycle_scooter_pct,2016 Category Share,36,-0.6019,Largest national crash category; measures two-wheeler dominance in each State/UT.,Input Predictor,0
+4,share_2016_auto_rickshaw_pct,2016 Category Share,36,-0.0365,Captures urban intermediate public-transport exposure.,Input Predictor,0
+5,share_2016_motor_car_pct,2016 Category Share,36,-0.2706,Primary private four-wheeler crash share; distinguishes urbanized/car-heavy traffic profiles.,Input Predictor,0
+6,share_2016_jeep_pct,2016 Category Share,36,-0.1277,Captures semi-urban/rural passenger utility vehicle share.,Input Predictor,0
+7,share_2016_bus_pct,2016 Category Share,36,-0.5211,Public passenger transport share; important for multi-casualty risk patterns.,Input Predictor,0
+8,share_2016_truck_lorry_pct,2016 Category Share,36,0.176,Major freight vehicle share strongly linked to severe/highway collisions.,Input Predictor,0
+9,share_2016_tractor_pct,2016 Category Share,36,0.2874,Captures rural/agricultural vehicle crash exposure.,Input Predictor,0
+10,share_2016_other_objects_pct,2016 Category Share,36,0.5518,Captures non-standard/fixed-object or unclassified collision patterns.,Input Predictor,0

@@ -1,0 +1,34 @@
+Feature_Name,Feature_Group,Selection_Status,Non_Null_Count,Corr_With_Total_2016,Corr_With_Fatal_Pct_2016,Rationale
+total_accidents_2012,Yearly Scale,Excluded,35,0.9579,-0.2698,Redundant with total_accidents_2016 (r > 0.95) and missing for Telangana.
+fatal_accidents_2012,Yearly Fatalities,Excluded,35,0.8535,-0.094,Redundant with 2016 totals and missing for Telangana.
+persons_killed_2012,Yearly Casualties,Excluded,35,0.8457,-0.0892,Redundant with fatal_accidents_2012 (r > 0.99) and missing for Telangana.
+persons_injured_2012,Yearly Casualties,Excluded,35,0.9646,-0.3011,Collinear with total_accidents_2012 (r > 0.96) and missing for Telangana.
+total_accidents_2014,Yearly Scale,Excluded,36,0.9772,-0.278,Highly redundant with total_accidents_2016 (r > 0.97).
+fatal_accidents_2014,Yearly Fatalities,Excluded,36,0.8811,-0.0967,Highly redundant with fatal_accidents_2016 (r > 0.99).
+persons_killed_2014,Yearly Casualties,Excluded,36,0.8725,-0.0915,Collinear with fatal_accidents_2014 (r > 0.99).
+persons_injured_2014,Yearly Casualties,Excluded,36,0.9851,-0.3106,Collinear with total_accidents_2014 (r > 0.96).
+total_accidents_2016,Scale / Exposure,Selected,36,1.0,-0.2887,Complete 36-State/UT measure of overall 2016 accident volume.
+fatal_accidents_2016,Yearly Fatalities,Excluded,36,0.8896,-0.0982,Direct component of fatal_accident_pct_2016 and collinear with total_accidents_2016 / persons_killed_2016.
+persons_killed_2016,Yearly Casualties,Excluded,36,0.8749,-0.0885,Nearly identical to fatal_accidents_2016 (r = 0.999); redundant.
+persons_injured_2016,Yearly Casualties,Excluded,36,0.9865,-0.3144,Collinear with total_accidents_2016 (r > 0.98).
+fatal_accident_pct_2012,Severity Rate,Excluded,35,-0.269,0.5694,Missing for Telangana (n = 35); superseded by 2016 severity rate.
+fatal_accident_pct_2014,Severity Rate,Excluded,36,-0.2068,0.5464,Strongly correlated with fatal_accident_pct_2016; 2016 retained as most recent.
+fatal_accident_pct_2016,Severity Rate,Selected,36,-0.2887,1.0,Normalized 2016 crash severity (% of accidents that are fatal); avoids State-size bias.
+change_accidents_2012_2014,Temporal Change,Excluded,35,-0.1472,0.0405,Missing for Telangana and distorted by 2014 Andhra Pradesh bifurcation.
+change_accidents_2014_2016,Temporal Change,Excluded,36,-0.0727,0.0018,Scale-dependent; pct_change_2014_2016 provides size-normalized comparison.
+pct_change_2012_2014,Temporal Trend,Excluded,35,-0.1143,0.1109,Missing for Telangana and affected by 2014 state bifurcation.
+pct_change_2014_2016,Temporal Trend,Selected,36,-0.014,-0.183,Captures 2014-to-2016 relative crash change across all 36 States/UTs without Telangana NA.
+share_2016_motor_cycle_scooter_pct,2016 Category Share,Selected,36,0.4112,-0.6019,Largest national crash category; measures two-wheeler dominance in each State/UT.
+share_2016_moped_scooty_pct,2016 Category Share,Excluded,36,0.0842,0.1349,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_auto_rickshaw_pct,2016 Category Share,Selected,36,0.156,-0.0365,Captures urban intermediate public-transport exposure.
+share_2016_motor_car_pct,2016 Category Share,Selected,36,-0.1491,-0.2706,Primary private four-wheeler crash share; distinguishes urbanized/car-heavy traffic profiles.
+share_2016_jeep_pct,2016 Category Share,Selected,36,0.078,-0.1277,Captures semi-urban/rural passenger utility vehicle share.
+share_2016_taxi_pct,2016 Category Share,Excluded,36,-0.2216,0.0589,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_bus_pct,2016 Category Share,Selected,36,0.3231,-0.5211,Public passenger transport share; important for multi-casualty risk patterns.
+share_2016_truck_lorry_pct,2016 Category Share,Selected,36,-0.0368,0.176,Major freight vehicle share strongly linked to severe/highway collisions.
+share_2016_tempo_pct,2016 Category Share,Excluded,36,0.2354,-0.0112,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_articulated_vehicle_trolley_pct,2016 Category Share,Excluded,36,0.1962,0.0816,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_e_rickshaw_pct,2016 Category Share,Excluded,36,0.1089,0.0203,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_tractor_pct,2016 Category Share,Selected,36,0.162,0.2874,Captures rural/agricultural vehicle crash exposure.
+share_2016_other_motor_vehicles_pct,2016 Category Share,Excluded,36,-0.1088,-0.1797,Minor/sparse 2016 category share excluded from compact subset to prevent exact sum-to-100% collinearity.
+share_2016_other_objects_pct,2016 Category Share,Selected,36,-0.1657,0.5518,Captures non-standard/fixed-object or unclassified collision patterns.

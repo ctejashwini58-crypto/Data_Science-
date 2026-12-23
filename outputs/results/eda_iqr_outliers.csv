@@ -1,0 +1,10 @@
+Metric,Q1,Q3,IQR,Lower_Fence,Upper_Fence,Outlier_Count,Outlier_States_UTs
+2012_total_accidents,451.0,18240.0,17789.0,-26232.5,44923.5,3,"Tamil Nadu (67,757), Maharashtra (66,316), Madhya Pradesh (51,210)"
+2014_total_accidents,498.75,20986.5,20487.75,-30232.88,51718.12,3,"Tamil Nadu (67,250), Maharashtra (61,627), Madhya Pradesh (53,472)"
+2016_total_accidents,510.25,21839.0,21328.75,-31482.88,53832.12,1,"Tamil Nadu (70,931)"
+2012_fatal_accidents,134.0,4808.5,4674.5,-6877.75,11820.25,4,"Tamil Nadu (15,072), Andhra Pradesh (13,560), Uttar Pradesh (13,293), Maharashtra (11,994)"
+2014_fatal_accidents,126.25,5695.75,5569.5,-8228.0,14050.0,1,"Tamil Nadu (14,165)"
+2016_fatal_accidents,132.75,6152.25,6019.5,-8896.5,15181.5,2,"Tamil Nadu (15,957), Uttar Pradesh (15,768)"
+2012_persons_killed,148.0,5226.5,5078.5,-7469.75,12844.25,4,"Tamil Nadu (16,175), Uttar Pradesh (16,149), Andhra Pradesh (14,964), Maharashtra (13,333)"
+2014_persons_killed,138.5,6132.75,5994.25,-8852.88,15124.12,2,"Uttar Pradesh (16,287), Tamil Nadu (15,190)"
+2016_persons_killed,149.5,6646.25,6496.75,-9595.62,16391.38,2,"Uttar Pradesh (18,680), Tamil Nadu (17,083)"

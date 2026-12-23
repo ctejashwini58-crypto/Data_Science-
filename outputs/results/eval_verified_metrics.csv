@@ -1,0 +1,3 @@
+Model,Saved_MAE,Recalculated_MAE,Saved_RMSE,Recalculated_RMSE,Saved_R2,Recalculated_R2,Matches_Saved_Table
+Ridge Regression Pipeline (alpha=1.0),13.7346,13.7346,16.5564,16.5564,0.28,0.28,True
+Dummy Regressor Baseline (Mean),15.5275,15.5275,20.0688,20.0688,-0.058,-0.058,True
